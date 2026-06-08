@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Space Grotesk', sans-serif;
+    background-color: #07080f;
+    color: #e8eaf6;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::-webkit-scrollbar { width: 4px; height: 4px; }
+  ::-webkit-scrollbar-track { background: #0d0f1c; }
+  ::-webkit-scrollbar-thumb { background: #3d4480; border-radius: 4px; }
+  ::-webkit-scrollbar-thumb:hover { background: #4f6ef7; }
+  ::selection { background: rgba(79,110,247,0.3); }
+}
+
+@layer utilities {
+  .glass {
+    background: rgba(31, 35, 64, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+  .gradient-text {
+    background: linear-gradient(90deg, #6b86ff, #a78bfa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .gradient-bg { background: linear-gradient(135deg, #4f6ef7, #8b5cf6); }
+  .card-glow   { box-shadow: 0 0 30px rgba(79,110,247,0.12); }
+  .purple-glow { box-shadow: 0 0 30px rgba(139,92,246,0.15); }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+}

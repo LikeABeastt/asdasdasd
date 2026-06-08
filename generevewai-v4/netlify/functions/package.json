@@ -1,0 +1,10 @@
+{
+  "name": "generevewai-functions",
+  "version": "1.0.0",
+  "description": "Netlify serverless functions for GeneReviewAI",
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "mammoth": "^1.8.0",
+    "pdf-parse": "^1.1.1"
+  }
+}
